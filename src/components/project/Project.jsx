@@ -2,7 +2,7 @@ import TextGradient from "../../components/text-gradient/TextGradient"
 import TechStack from "../tech-stack/TechStack"
 import { TitleM } from "../../styled-components/titles"
 
-import { LinkAnchor, LinkImage, LinksContainer, ProjectBody, ProjectContainer, ProjectImage, ProjectImageWrapper, ProjectInfo } from "./styles"
+import { LinkAnchor, LinkImage, LinksContainer, ProjectBody, ProjectContainer, ProjectImage, ProjectImageTitle, ProjectImageWrapper, ProjectInfo } from "./styles"
 
 import github from '../../assets/icons/github-icon.svg'
 import site from '../../assets/icons/site-icon.svg'
@@ -36,6 +36,7 @@ const Project = ({
   const renderProjectImage = () => (
     <ProjectImageWrapper image={image}>
       <ProjectImage src={image} loading="lazy" alt={`${title} image`} />
+      <ProjectImageTitle translate="no">{title}</ProjectImageTitle>
     </ProjectImageWrapper>
   )
 
@@ -60,7 +61,6 @@ const Project = ({
   return (
     <ProjectContainer onClick={() => {
       if (size.width > 1300) return;
-      console.log(size);
       setProjectInDialog({ description, title, image, links, stack })
       document.querySelector('body').classList.add('freeze');
       dialogRef.current?.showModal()

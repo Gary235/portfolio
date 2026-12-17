@@ -11,7 +11,6 @@
     "deploy": "git push && gh-pages -d dist"
   },
   "dependencies": {
-    "@emailjs/browser": "^3.6.2",
     "@floating-ui/react": "^0.25.3",
     "animejs": "^3.2.1",
     "react": "^17.0.2",

@@ -68,6 +68,8 @@ export const ProjectImageWrapper = styled.figure`
 
   @media screen and (max-width: 1300px) {
     width: 100%;
+    border-radius: 0.5rem;
+    overflow: hidden;
 
     &::before {
       display: none;
@@ -83,8 +85,30 @@ export const ProjectImage = styled.img`
 
   @media screen and (max-width: 1300px) {
     width: 100%;
+    border-radius: 0.5rem;
   }
 `
+export const ProjectImageTitle = styled.h3`
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 3rem 1rem 0.9rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.65) 50%, rgba(0, 0, 0, 0) 100%);
+  border-radius: 0 0 0.5rem 0.5rem;
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  pointer-events: none;
+
+  @media screen and (max-width: 1300px) {
+    display: block;
+  }
+`
+
 export const LinksContainer = styled.span`
   position: absolute;
   left: ${({toTheLeft}) => toTheLeft ? 'calc(100% + 1.25rem)' : '-3.25rem'};

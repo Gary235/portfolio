@@ -45,7 +45,7 @@ const Home = () => {
         </Titles>
         <Buttons>
           <MulticolorButton onClick={() => goTo("myprojects") }>see my projects</MulticolorButton>
-          <BWButton onClick={() => goTo("contact") }>contact me</BWButton>
+          {/* <BWButton onClick={() => goTo("contact") }>contact me</BWButton> */}
         </Buttons>
       </Info>
       <Tilt perspective={500} scale={1.15} style={{position: 'relative'}}>

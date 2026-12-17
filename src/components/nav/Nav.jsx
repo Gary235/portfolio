@@ -46,7 +46,7 @@ const Nav = () => {
             <NavListItem text="home" url="#home" clickHandler={toggleMobileNavList} />
             <NavListItem text="about me" url="#aboutme" clickHandler={toggleMobileNavList} />
             <NavListItem text="my projects" url="#myprojects" clickHandler={toggleMobileNavList} />
-            <NavListItem text="contact me" url="#contact" clickHandler={toggleMobileNavList} />
+            {/* <NavListItem text="contact me" url="#contact" clickHandler={toggleMobileNavList} /> */}
           </NavList>
         </NavBar>
       )}

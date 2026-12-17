@@ -6,16 +6,44 @@ import TechStack from "../../components/tech-stack/TechStack"
 
 import { MyProjectsContainer, ProjectModal } from "./styles"
 
+import footballvision from '../../assets/projects/footballvision.jpg'
+import cvtailor from '../../assets/projects/cvtailor.jpg'
+import menubuilder from '../../assets/projects/menubuilder.jpg'
+import benefits from '../../assets/projects/benefits.jpg'
 import umlcollab from '../../assets/projects/umlcollab.jpg'
 import video2ascii from '../../assets/projects/video2ascii.jpg'
 import tuki from '../../assets/projects/tuki.jpg'
-import watchlog from '../../assets/projects/watchlog.jpg'
-import realtimetranslator from '../../assets/projects/rtt.jpg'
-import betteryoutube from '../../assets/projects/betteryoutube.jpg'
-import calculator from '../../assets/projects/calculator.jpg'
 import { LinkAnchor, LinkImage } from "../../components/project/styles"
 
 const PROJECTS = [
+  {
+    title: 'FootballVision',
+    description: 'Video analysis for amateur and youth football clubs. Upload match footage and it <strong>detects and tracks players and the ball</strong>, separates teams by kit colour and maps everyone onto a <strong>top-down tactical view</strong> of the pitch. <br/><br/> Built with YOLO, ByteTrack and OpenCV, and measured against ground-truth data. <em>Currently a Phase 1 technical experiment.</em>',
+    image: footballvision,
+    stack: ['python'],
+    links: ['https://github.com/Gary235/football-analysis']
+  },
+  {
+    title: 'CV Tailor',
+    description: 'Build one detailed professional profile, paste a job posting and get a <strong>CV tailored to its keywords and tone</strong>, plus a <strong>match score and a gap report</strong>. Available in Spanish and English, with PDF and DOCX export. <br/><br/> <em>It never invents qualifications:</em> every AI rewrite that adds a number or skill not in your profile is rejected automatically.',
+    image: cvtailor,
+    stack: ['python', 'html', 'css', 'javascript'],
+    links: ['https://github.com/Gary235/cv-builder']
+  },
+  {
+    title: 'Menu Builder',
+    description: 'Menu-in-minutes for restaurants: a <strong>hosted mobile menu</strong>, QR code, print-ready PDF, <strong>bulk price updates</strong> with preview and one-tap "sold out" toggles. <br/><br/> <em>Fast to set up, easy to keep up to date.</em>',
+    image: menubuilder,
+    stack: ['typescript', 'react'],
+    links: ['https://github.com/Gary235/menu-builder']
+  },
+  {
+    title: 'Benefits Today',
+    description: 'A mobile-first web app that collects <strong>Argentine bank, wallet and membership discounts</strong> and shows which ones apply <strong>today</strong> for the cards you own, sorted by real savings on the amount you plan to spend. <br/><br/> <em>Pick your cards, type an amount, pay with the best one.</em>',
+    image: benefits,
+    stack: ['typescript', 'react', 'vercel'],
+    links: ['https://github.com/Gary235/benefits-today', 'https://benefits-today.vercel.app/']
+  },
   {
     title: 'UMLCollab',
     description: 'UMLCollab is an innovative tool that enhances UML diagramming with <strong>real-time collaborative features</strong>. With support for various diagram types and robust access controls, it is ideal for developers, project managers, and teams seeking a powerful solution for their diagramming needs. <br/><br/> Empower Your Team\'s Creativity - Diagram Together with UMLCollab!',
@@ -36,34 +64,6 @@ const PROJECTS = [
     image: tuki,
     stack: ['c', 'shell'],
     links: ['https://github.com/Gary235/tuki']
-  },
-  {
-    title: 'WatchLog',
-    description: "A personalized watchlist and show tracker. Seamlessly manage the shows you're currently watching with ease. Keep tabs on your favorite series, never missing a beat. <br/><br/> <strong>Stay organized, stay entertained.</strong>",
-    image: watchlog,
-    stack: ['react', 'mantine', 'netlify'],
-    links: ['https://github.com/Gary235/watch-log', 'https://watch-log.netlify.app/']
-  },
-  {
-    title: 'Real Time Translator',
-    description: "The Real Time Translator is a personal project that offers <strong>instant text translation</strong> across multiple languages in real time. Whether you're bridging language gaps or exploring foreign content, this project has you covered. <br/><br/> It uses <i>OpenCv, Pytesseract and Tkinter.</i>",
-    image: realtimetranslator,
-    stack: ['python'],
-    links: ['https://github.com/Gary235/real-time-translator']
-  },
-  {
-    title: 'Better Youtube',
-    description: 'A <strong>YouTube clone</strong> that brings the familiar experience you love. Dive into a world of videos, creators, and endless entertainment. Discover, watch, and engage just like you would on the original platform. <br/><br/> Welcome to a familiar yet exciting new space.',
-    image: betteryoutube,
-    stack: ['react', 'typescript', 'netlify'],
-    links: ['https://github.com/Gary235/Better-Youtube', 'https://betteryoutube.netlify.app/']
-  },
-  {
-    title: 'Calculator',
-    description: 'Experience effortless number crunching and mathematical convenience at your fingertips. Simplify complex calculations and enjoy a <strong>user-friendly interface</strong> that makes math a breeze. <br/><br/> Elevate your computation game with our powerful yet intuitive calculator solution.',
-    image: calculator,
-    stack: ['html', 'css', 'javascript'],
-    links: ['https://github.com/Gary235/Simple-Calculator', 'https://gary235.github.io/Simple-Calculator/']
   }
 ]
 
